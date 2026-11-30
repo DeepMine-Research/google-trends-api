@@ -1,0 +1,61 @@
+{
+  "actor": "deepmine/google-trends-api",
+  "verifiedOnUtc": "2026-11-30",
+  "source": "public API",
+  "inputFields": [
+    "searchTerms",
+    "geo",
+    "timeframe",
+    "sections"
+  ],
+  "outputFields": {
+    "keyword": {
+      "type": "string"
+    },
+    "geoName": {
+      "type": "string"
+    },
+    "timeframe": {
+      "type": "string"
+    },
+    "interestOverTime": {
+      "type": [
+        "array",
+        "null"
+      ]
+    },
+    "relatedQueriesTop": {
+      "type": [
+        "array",
+        "null"
+      ]
+    },
+    "relatedQueriesRising": {
+      "type": [
+        "array",
+        "null"
+      ]
+    },
+    "trendsUrl": {
+      "type": "string"
+    }
+  },
+  "events": [
+    {
+      "key": "apify-default-dataset-item",
+      "name": "Search term",
+      "description": "One search term's Google Trends data in your dataset (interest over time, regions, related queries). Terms Google has no data for are free.",
+      "usdPerEvent": {
+        "FREE": "0.00119",
+        "BRONZE": "0.00059",
+        "SILVER": "0.00029",
+        "GOLD": "0.00019",
+        "PLATINUM": "0.00019",
+        "DIAMOND": "0.00019"
+      },
+      "oneTime": false
+    }
+  ],
+  "defaultBuild": "0.5.2",
+  "pricingEffectiveSince": "2026-10-05T00:43:32.833Z"
+}
