@@ -1,0 +1,13 @@
+{
+  "searchTerms": [
+    "notion",
+    "obsidian",
+    "evernote"
+  ],
+  "compareTerms": true,
+  "geo": "US",
+  "timeframe": "today 12-m",
+  "sections": [
+    "interestOverTime"
+  ]
+}
