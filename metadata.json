@@ -2,15 +2,17 @@
   "repo": "google-trends-api",
   "actor": "deepmine/google-trends-api",
   "homepage": "https://apify.com/deepmine/google-trends-api",
-  "description": "Google Trends API via Apify, with Python, Node.js, curl, MCP, and n8n examples.",
+  "description": "Google Trends API on Apify: interest over time, regional interest and related queries for keyword research. Python, Node.js, cURL, n8n and MCP examples.",
   "topics": [
-    "google-trends-api",
-    "google-trends",
-    "keyword-research",
-    "search-analytics",
+    "apify",
     "apify-actor",
-    "apify-api",
-    "mcp-server",
-    "n8n-workflow"
+    "google-trends",
+    "google-trends-api",
+    "google-trends-scraper",
+    "keyword-research",
+    "trend-analysis",
+    "search-analytics",
+    "mcp",
+    "n8n"
   ]
 }
