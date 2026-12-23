@@ -1,10 +1,31 @@
 # Google Trends API
 
-Get Google Trends interest over time, geographic interest, and related searches. The examples call the hosted [Apify Actor](https://apify.com/deepmine/google-trends-api) and return its default dataset as JSON.
+## Switch from Apify's Google Trends Scraper in 10 seconds
+
+**From $0.19/1K search terms, all-in, $0 start, no login. 5x cheaper than the most used Google Trends scraper on Apify.** Change one Actor ID, then fill in the fields below:
+
+```diff
+- run = client.actor("apify/google-trends-scraper").call(run_input=run_input)
++ run = client.actor("deepmine/google-trends-api").call(run_input=run_input)
+```
 
 <!-- price-sync: actor=deepmine/google-trends-api -->
-> **All-in price, checked December 15, 2026:** [Google Trends Scraper](https://apify.com/deepmine/google-trends-api) costs $1.19 on Free and $0.19 on Business per 1,000 search terms, interest over time, regions and related queries included, with no start fee.
->
+| Price per 1,000 search terms | This Actor | `apify/google-trends-scraper` | Cheaper |
+| --- | ---: | ---: | ---: |
+| Free | **$1.19** | $6.00 | 5x |
+| Starter | **$0.59** | $5.00 | 8x |
+| Scale | **$0.29** | $4.00 | 13x |
+| Business | **$0.19** | $3.00 | 15x |
+| Start fee | **$0** | $0.00005 per GB of memory | |
+
+USD per 1,000 search terms, Apify Store list prices checked December 22, 2026. The headline is the smallest gap of the four plans, rounded down. Add-ons of the other Actor are left out. You need an Apify account and token to run it.
+
+**Input mapping:** put your terms in `searchTerms`, the country, state or metro in `geo` and the time range in `timeframe`. `compareTerms` puts up to 5 comma-separated terms on one scale. Interest over time, regions and related queries are in the price, and terms Google has no data for are free.
+
+**Ready to import:** the [n8n workflow](n8n/workflow.json) and [MCP config](mcp/config.json) in this repo. More n8n, Make and MCP files are in [our templates](https://github.com/Preternix/apify-n8n-templates) and on [preternix.com](https://preternix.com/templates/).
+
+Get Google Trends interest over time, geographic interest, and related searches. The examples call the hosted [Apify Actor](https://apify.com/deepmine/google-trends-api) and return its default dataset as JSON.
+
 > **Running 100k+ rows a month?** Email [enterprise@preternix.com](mailto:enterprise@preternix.com) for a free 1,000-row side-by-side test and a Business plan cost projection.
 
 ## Copy-paste quickstart
@@ -119,9 +140,9 @@ Selected dataset fields. Availability varies by record and input settings.
 
 ## Pricing
 
-Pricing checked on 2026-12-15 UTC. Prices are in USD per 1,000 events. Your Apify plan determines the tier. Check [current pricing](https://apify.com/deepmine/google-trends-api/pricing) before running at scale.
+USD per 1,000 events, checked December 22, 2026. Your Apify plan sets the price. Check [current pricing](https://apify.com/deepmine/google-trends-api/pricing) before running at scale.
 
-| Event | FREE | BRONZE | SILVER | GOLD | PLATINUM | DIAMOND | When charged |
+| Event | Free | Starter | Scale | Business | Platinum | Diamond | When charged |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
 | Search term | $1.19 | $0.59 | $0.29 | $0.19 | $0.19 | $0.19 | One search term's Google Trends data in your dataset (interest over time, regions, related queries). Terms Google has no data for are free. |
 
